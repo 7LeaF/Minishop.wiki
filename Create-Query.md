@@ -5,6 +5,7 @@ conn system/system;
 create user minishop identified by minishop;
 grant resource, connect to minishop;
 
+CREATE SEQUENCE order_code_seq;
 
 CREATE TABLE USERS(
  USER_ID VARCHAR2(20),
