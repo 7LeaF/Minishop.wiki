@@ -4,6 +4,7 @@
 conn system/system;
 create user minishop identified by minishop;
 grant resource, connect to minishop;
+conn minishop/minishop;
 
 CREATE SEQUENCE order_code_seq;
 
